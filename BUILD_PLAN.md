@@ -40,7 +40,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m02 Storage Internals
 - [x] m03 Controllers & KRaft
 - [x] m04 Replication & Durability
-- [ ] m05 Producers in Depth
+- [x] m05 Producers in Depth
 - [ ] m06 Consumers in Depth
 - [ ] m07 Delivery Semantics & Exactly-Once
 - [ ] m08 Schemas & Data Contracts
