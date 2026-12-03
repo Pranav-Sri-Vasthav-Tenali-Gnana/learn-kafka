@@ -39,7 +39,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m01 Kafka Fundamentals (5 lessons, 225 questions)
 - [x] m02 Storage Internals
 - [x] m03 Controllers & KRaft
-- [ ] m04 Replication & Durability
+- [x] m04 Replication & Durability
 - [ ] m05 Producers in Depth
 - [ ] m06 Consumers in Depth
 - [ ] m07 Delivery Semantics & Exactly-Once

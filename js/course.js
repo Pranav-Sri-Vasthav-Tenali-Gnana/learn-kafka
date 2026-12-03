@@ -100,7 +100,7 @@ export const MODULES = [
 ];
 
 // Modules whose lessons and question banks are written. Others show as "coming soon".
-export const READY = new Set(['m01', 'm02', 'm03']);
+export const READY = new Set(['m01', 'm02', 'm03', 'm04']);
 
 export const LESSONS = [];
 MODULES.forEach((m, mi) => m.ls.forEach(([id, t, sub], li) => LESSONS.push({ id, t, sub, m, mi, li })));
