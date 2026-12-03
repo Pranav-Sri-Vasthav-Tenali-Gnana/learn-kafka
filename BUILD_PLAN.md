@@ -43,7 +43,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m05 Producers in Depth
 - [x] m06 Consumers in Depth
 - [x] m07 Delivery Semantics & Exactly-Once
-- [ ] m08 Schemas & Data Contracts
+- [x] m08 Schemas & Data Contracts
 - [ ] m09 Kafka Connect & CDC
 - [ ] m10 Kafka Streams & ksqlDB
 - [ ] m11 Security
