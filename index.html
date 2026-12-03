@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<style>html.locked body>*:not(#gate){display:none!important}</style>
+<script>document.documentElement.classList.add('locked')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offset · Learn Apache Kafka</title>
+<meta name="description" content="Interactive Apache Kafka course at production depth: storage internals, KRaft, replication, producers, consumers, exactly-once, schemas, Connect, Streams, security, operations and thousands of practice questions.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111827'/><rect x='5' y='11' width='6' height='8' rx='1.5' fill='%232dd4bf'/><rect x='13' y='11' width='6' height='8' rx='1.5' fill='%232dd4bf'/><rect x='21' y='11' width='6' height='8' rx='1.5' fill='none' stroke='%23a78bfa' stroke-width='2'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/board.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">
+    <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="8" fill="var(--chip)"/><rect x="5" y="11" width="6" height="8" rx="1.5" fill="var(--acc)"/><rect x="13" y="11" width="6" height="8" rx="1.5" fill="var(--acc)"/><rect x="21" y="11" width="6" height="8" rx="1.5" fill="none" stroke="var(--acc2)" stroke-width="2"/><path d="M24 24v-3" stroke="var(--acc2)" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span>Offset</span>
+  </a>
+  <nav class="tabs">
+    <a href="#/" data-tab="learn">Learn</a>
+    <a href="#/test" data-tab="test">Test yourself</a>
+    <a href="#/board" data-tab="board">Design Board</a>
+    <a href="#/cheatsheets" data-tab="cheatsheets">Cheatsheets</a>
+  </nav>
+  <div class="top-right">
+    <button class="search-btn" id="searchBtn"><span>Search lessons…</span><kbd>Ctrl K</kbd></button>
+    <button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button>
+    <button class="icon-btn menu-btn" id="menuBtn" title="Course menu">☰</button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="side" id="side"></aside>
+  <main id="view"></main>
+</div>
+<div class="search-pop" id="searchPop" hidden>
+  <div class="search-box">
+    <input id="searchInput" placeholder="Search lessons and concepts…" autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</div>
+<script type="module" src="js/gate.js" data-app="./app.js"></script>
+</body>
+</html>
