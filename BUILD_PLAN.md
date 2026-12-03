@@ -37,7 +37,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 ## Status
 - [x] Engine, branding (Offset, `offset:` keys), gate (shared hub login, same `js/gate.json` as other courses)
 - [x] m01 Kafka Fundamentals (5 lessons, 225 questions)
-- [ ] m02 Storage Internals
+- [x] m02 Storage Internals
 - [ ] m03 Controllers & KRaft
 - [ ] m04 Replication & Durability
 - [ ] m05 Producers in Depth
