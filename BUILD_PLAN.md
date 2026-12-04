@@ -50,7 +50,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m12 Operations & Performance
 - [x] m13 Multi-Cluster & Disaster Recovery
 - [x] m14 Event-Driven Patterns
-- [ ] m15 Capstone: An Order Pipeline
+- [x] m15 Capstone: An Order Pipeline
 - [ ] (optional) Kafka simulators: partition/consumer-group assignment, ISR/acks/high-watermark, rebalance protocols, compaction
 
 When adding a module: write `js/lessons/mXX.js` (â‰¥10 steps per lesson), `js/tests/mXX.js` (45 per lesson), add the id to `READY`, run both checkers, walk every lesson in the browser, update this file, README counts and the hub card.
