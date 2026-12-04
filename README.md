@@ -8,7 +8,7 @@ An interactive Apache Kafka course at production depth, built on the ideas in *K
 - **Test yourself**: 45 questions per lesson (20 multiple choice, 12 estimates whose arithmetic is shown and machine-checked, 10 theory questions with model answers, 3 design tasks with rubrics).
 - **Design Board** to sketch Kafka architectures, and **cheatsheets** generated from the lessons.
 
-Modules are published as they are finished; unfinished ones show as “coming soon”.
+All 15 modules are published: 73 lessons, 3,285 questions.
 
 ## Run locally
 ```

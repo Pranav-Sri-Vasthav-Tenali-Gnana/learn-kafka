@@ -35,6 +35,9 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - Browser walk: a small JS routine steps every lesson (`location.hash = #/<id>/<n>`), checks the step panel renders and that no visible node leaves the 1000Ã—520 canvas.
 
 ## Status
+
+COMPLETE 2026-12-04: 15 modules, 73 lessons, 3,285 questions, all live.
+
 - [x] Engine, branding (Offset, `offset:` keys), gate (shared hub login, same `js/gate.json` as other courses)
 - [x] m01 Kafka Fundamentals (5 lessons, 225 questions)
 - [x] m02 Storage Internals
