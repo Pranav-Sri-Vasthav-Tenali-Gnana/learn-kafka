@@ -23,7 +23,7 @@ export default {
     { tag: 'CONCEPT', n: 'Metadata', h: 'Bootstrap and metadata',
       p: ['On first use the producer connects to one of the `bootstrap.servers` and fetches **metadata**: all brokers, and for each partition of the topic its leader. It caches this and refreshes it every `metadata.max.age.ms` (5 min) or when an error such as `NOT_LEADER_OR_FOLLOWER` says it is stale.', 'In Java, the first `send()` to a new topic blocks (up to `max.block.ms`, 60 s) until metadata arrives. In librdkafka the record is queued and sent once metadata is available.'],
       c: ['tip', 'bootstrap.servers only needs a few brokers; the rest come from metadata.'],
-      add: ['md'], o: { md: { t: 'orders-0 → b1 · orders-1 → b2 · orders-2 → b1' } }, f: [['snd', 'b1', 'acc2', 'Metadata']] },
+      add: ['b1', 'md'], o: { md: { t: 'orders-0 → b1 · orders-1 → b2 · orders-2 → b1' } }, f: [['snd', 'b1', 'acc2', 'Metadata']] },
     { tag: 'CONCEPT', n: 'Serialise', h: 'Serialising key and value',
       p: ['The record’s key and value are converted to bytes by the configured **serialisers**: `StringSerializer`, `ByteArraySerializer`, Avro/Protobuf/JSON Schema serialisers with Schema Registry, or your own. In confluent-kafka-python you can pass bytes or str directly, or use `SerializingProducer` / serializer objects.', 'Serialisation errors are raised immediately in your thread: the record never enters the accumulator.'],
       c: ['key', 'Serialisers turn objects into bytes before partitioning.'],

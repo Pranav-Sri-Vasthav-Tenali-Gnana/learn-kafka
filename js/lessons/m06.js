@@ -224,7 +224,7 @@ finally:
     { tag: 'CASE', n: 'Duplicates', h: 'Where duplicates come from',
       p: ['Process records 100–105 (writing to the database), then crash **before** the commit of 106 happens. The committed offset is still 100. The next owner re-reads 100–105 and writes them again.', 'This is **at-least-once**: nothing lost, some records processed twice. It is the normal consequence of committing after processing; make processing **idempotent** (upserts keyed by event id) or dedupe.'],
       c: ['key', 'Commit after processing ⇒ crash between them ⇒ duplicates (at-least-once).'],
-      f: [['c', 'db', 'good', 'write 100–105']], o: { c: { s: 'bad', badge: 'CRASH', sub: 'before commit' }, off: { sub: 'billing/orders-3 → 100' }, db: { s: 'good', sub: 'rows 100–105' }, log: { hl: [0, 1, 2, 3, 4, 5] }, note: { t: 'Restart from 100 → 100–105 processed twice' } }, m: ['106', '100', '!duplicates'] },
+      add: ['db'], f: [['c', 'db', 'good', 'write 100–105']], o: { c: { s: 'bad', badge: 'CRASH', sub: 'before commit' }, off: { sub: 'billing/orders-3 → 100' }, db: { s: 'good', sub: 'rows 100–105' }, log: { hl: [0, 1, 2, 3, 4, 5] }, note: { t: 'Restart from 100 → 100–105 processed twice' } }, m: ['106', '100', '!duplicates'] },
     { tag: 'CASE', n: 'Losses', h: 'Where losses come from',
       p: ['Reverse the order: commit 106 as soon as records arrive, then process. If the consumer crashes after committing but before writing 103–105, those records are **skipped** forever: **at-most-once**.', 'Committing before processing is only acceptable when losing records is fine (e.g. sampling metrics).'],
       c: ['warn', 'Commit before processing ⇒ crash ⇒ lost records (at-most-once).'],

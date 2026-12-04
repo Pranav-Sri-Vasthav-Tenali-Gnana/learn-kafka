@@ -47,7 +47,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m09 Kafka Connect & CDC
 - [x] m10 Kafka Streams & ksqlDB
 - [x] m11 Security
-- [ ] m12 Operations & Performance
+- [x] m12 Operations & Performance
 - [ ] m13 Multi-Cluster & Disaster Recovery
 - [ ] m14 Event-Driven Patterns
 - [ ] m15 Capstone: An Order Pipeline
