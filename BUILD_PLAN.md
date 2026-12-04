@@ -48,7 +48,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m10 Kafka Streams & ksqlDB
 - [x] m11 Security
 - [x] m12 Operations & Performance
-- [ ] m13 Multi-Cluster & Disaster Recovery
+- [x] m13 Multi-Cluster & Disaster Recovery
 - [ ] m14 Event-Driven Patterns
 - [ ] m15 Capstone: An Order Pipeline
 - [ ] (optional) Kafka simulators: partition/consumer-group assignment, ISR/acks/high-watermark, rebalance protocols, compaction
