@@ -46,7 +46,7 @@ Validate: `node tools/check.mjs` (lessons) and `node tools/checktests.mjs [m01 â
 - [x] m08 Schemas & Data Contracts
 - [x] m09 Kafka Connect & CDC
 - [x] m10 Kafka Streams & ksqlDB
-- [ ] m11 Security
+- [x] m11 Security
 - [ ] m12 Operations & Performance
 - [ ] m13 Multi-Cluster & Disaster Recovery
 - [ ] m14 Event-Driven Patterns
