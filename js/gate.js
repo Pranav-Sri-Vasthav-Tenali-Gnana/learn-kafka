@@ -25,7 +25,13 @@ async function derive(user, pass, salt, iter) {
   const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${user.trim().toLowerCase()}\n${pass}`), 'PBKDF2', false, ['deriveKey']);
   return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64(salt), iterations: iter }, base, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
 }
-const check = async (g, key) => new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(g.iv) }, key, b64(g.ct))) === 'ok';
+// gate.json holds one {iv, ct} per login (the owner's and any friends'), all with the shared salt; a key is valid if it opens any of them.
+const check = async (g, key) => {
+  for (const e of g.keys || [{ iv: g.iv, ct: g.ct }]) {
+    try { if (new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(e.iv) }, key, b64(e.ct))) === 'ok') return true; } catch { /* not this login */ }
+  }
+  return false;
+};
 
 async function unlock() {
   document.getElementById('gate')?.remove();
