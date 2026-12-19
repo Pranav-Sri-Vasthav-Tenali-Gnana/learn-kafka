@@ -368,3 +368,8 @@ button.x:hover{color:var(--bad)}
 .tq-mini{padding:3px 9px;font-size:12px;margin-left:6px}.tq-run{margin-top:6px}
 .tq-schema{padding:10px 14px;margin:10px 0 4px;font-size:13px;line-height:1.7}.tq-schema summary,.tq-setup summary{cursor:pointer;color:var(--acc);font-size:13px}
 .tq-setup{margin:0 0 8px}.tq-setup .tq-code{margin-top:6px}
+.hub-btn{display:inline-flex;align-items:center;gap:8px;flex:none;height:34px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);font-weight:600;font-size:13px;text-decoration:none}
+.hub-btn:hover,.hub-btn:focus-visible{border-color:var(--acc)}
+.hub-btn+.brand{min-width:120px}
+@media (max-width:1280px){.hub-btn{padding:0 8px}.hub-btn span{display:none}}
+@media (max-width:860px){.top{gap:10px}.hub-btn+.brand{min-width:0}}
